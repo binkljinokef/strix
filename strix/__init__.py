@@ -1,2 +1,5 @@
-"""Strix"""
-__version__="1.0.0"
+import os
+
+
+# Keep LiteLLM from loading a .env file at import time.
+os.environ.setdefault("LITELLM_MODE", "PRODUCTION")
